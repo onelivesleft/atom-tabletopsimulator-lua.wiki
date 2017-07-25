@@ -8,3 +8,5 @@ To manually install this package in Atom from Github:
 1. Type 'npm install mkdirp'
 1. Type 'apm link'
 1 You should be done!  Fire up Tabletop Simulator and Atom and see if you can Get Lua Scripts
+
+In future, to update simply run Github Desktop and hit Fetch origin / Pull
